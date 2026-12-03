@@ -1,0 +1,273 @@
+[
+{
+  "name":"[Lcom.fasterxml.jackson.databind.deser.BeanDeserializerModifier;"
+},
+{
+  "name":"[Lcom.fasterxml.jackson.databind.deser.Deserializers;"
+},
+{
+  "name":"[Lcom.fasterxml.jackson.databind.deser.KeyDeserializers;"
+},
+{
+  "name":"[Lcom.fasterxml.jackson.databind.deser.ValueInstantiators;"
+},
+{
+  "name":"[Lcom.fasterxml.jackson.databind.ser.BeanSerializerModifier;"
+},
+{
+  "name":"[Lcom.fasterxml.jackson.databind.ser.Serializers;"
+},
+{
+  "name":"[Lcom.huangbuild.mpp.model.AssignmentData;"
+},
+{
+  "name":"[Lcom.huangbuild.mpp.model.RelationData;"
+},
+{
+  "name":"[Lcom.huangbuild.mpp.model.ResourceData;"
+},
+{
+  "name":"[Lcom.huangbuild.mpp.model.TaskData;"
+},
+{
+  "name":"[Lcom.huangbuild.mpp.model.TimephasedAssignmentData;"
+},
+{
+  "name":"[Ljava.lang.Object;"
+},
+{
+  "name":"[Lorg.mpxj.AccrueType;"
+},
+{
+  "name":"[Lorg.mpxj.BookingType;"
+},
+{
+  "name":"[Lorg.mpxj.ConstraintType;"
+},
+{
+  "name":"[Lorg.mpxj.CurrencySymbolPosition;"
+},
+{
+  "name":"[Lorg.mpxj.DataType;"
+},
+{
+  "name":"[Lorg.mpxj.DayType;"
+},
+{
+  "name":"[Lorg.mpxj.EarnedValueMethod;"
+},
+{
+  "name":"[Lorg.mpxj.RecurrenceType;"
+},
+{
+  "name":"[Lorg.mpxj.RelationType;"
+},
+{
+  "name":"[Lorg.mpxj.ResourceRequestType;"
+},
+{
+  "name":"[Lorg.mpxj.ScheduleFrom;"
+},
+{
+  "name":"[Lorg.mpxj.TaskMode;"
+},
+{
+  "name":"[Lorg.mpxj.TimeUnit;"
+},
+{
+  "name":"[Lorg.mpxj.WorkGroup;"
+},
+{
+  "name":"com.fasterxml.jackson.databind.ext.Java7SupportImpl",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"com.huangbuild.mpp.model.AssignmentData",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"actualFinish","parameterTypes":[] }, {"name":"actualStart","parameterTypes":[] }, {"name":"actualWork","parameterTypes":[] }, {"name":"baselineFinish","parameterTypes":[] }, {"name":"baselineStart","parameterTypes":[] }, {"name":"baselineWork","parameterTypes":[] }, {"name":"finish","parameterTypes":[] }, {"name":"overtimeWork","parameterTypes":[] }, {"name":"regularWork","parameterTypes":[] }, {"name":"remainingWork","parameterTypes":[] }, {"name":"resourceId","parameterTypes":[] }, {"name":"resourceName","parameterTypes":[] }, {"name":"resourceType","parameterTypes":[] }, {"name":"resourceUniqueId","parameterTypes":[] }, {"name":"start","parameterTypes":[] }, {"name":"taskId","parameterTypes":[] }, {"name":"taskName","parameterTypes":[] }, {"name":"taskUniqueId","parameterTypes":[] }, {"name":"uniqueId","parameterTypes":[] }, {"name":"units","parameterTypes":[] }, {"name":"work","parameterTypes":[] }, {"name":"workContour","parameterTypes":[] }]
+},
+{
+  "name":"com.huangbuild.mpp.model.CalendarData",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"daysPerMonth","parameterTypes":[] }, {"name":"derived","parameterTypes":[] }, {"name":"exceptions","parameterTypes":[] }, {"name":"hoursByDay","parameterTypes":[] }, {"name":"isDefault","parameterTypes":[] }, {"name":"minutesPerDay","parameterTypes":[] }, {"name":"minutesPerWeek","parameterTypes":[] }, {"name":"name","parameterTypes":[] }, {"name":"parentCalendarUniqueId","parameterTypes":[] }, {"name":"type","parameterTypes":[] }, {"name":"uniqueId","parameterTypes":[] }, {"name":"workingDays","parameterTypes":[] }]
+},
+{
+  "name":"com.huangbuild.mpp.model.CalendarData$CalendarExceptionData",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"fromDate","parameterTypes":[] }, {"name":"name","parameterTypes":[] }, {"name":"toDate","parameterTypes":[] }, {"name":"working","parameterTypes":[] }]
+},
+{
+  "name":"com.huangbuild.mpp.model.CalendarData$WorkingHoursRange",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"end","parameterTypes":[] }, {"name":"start","parameterTypes":[] }]
+},
+{
+  "name":"com.huangbuild.mpp.model.DurationData",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"display","parameterTypes":[] }, {"name":"unit","parameterTypes":[] }, {"name":"value","parameterTypes":[] }]
+},
+{
+  "name":"com.huangbuild.mpp.model.ParseResult",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"assignments","parameterTypes":[] }, {"name":"errors","parameterTypes":[] }, {"name":"metadata","parameterTypes":[] }, {"name":"project","parameterTypes":[] }, {"name":"relations","parameterTypes":[] }, {"name":"resources","parameterTypes":[] }, {"name":"tasks","parameterTypes":[] }, {"name":"timephasedData","parameterTypes":[] }, {"name":"warnings","parameterTypes":[] }]
+},
+{
+  "name":"com.huangbuild.mpp.model.ParseResult$ParserMetadata",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"mpxjVersion","parameterTypes":[] }, {"name":"parsedAt","parameterTypes":[] }, {"name":"parserName","parameterTypes":[] }, {"name":"parserVersion","parameterTypes":[] }, {"name":"sourceFile","parameterTypes":[] }]
+},
+{
+  "name":"com.huangbuild.mpp.model.ProjectData",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"author","parameterTypes":[] }, {"name":"calendars","parameterTypes":[] }, {"name":"company","parameterTypes":[] }, {"name":"creationDate","parameterTypes":[] }, {"name":"currentDate","parameterTypes":[] }, {"name":"daysPerMonth","parameterTypes":[] }, {"name":"defaultCalendar","parameterTypes":[] }, {"name":"fileApplication","parameterTypes":[] }, {"name":"fileType","parameterTypes":[] }, {"name":"finishDate","parameterTypes":[] }, {"name":"lastSaved","parameterTypes":[] }, {"name":"manager","parameterTypes":[] }, {"name":"minutesPerDay","parameterTypes":[] }, {"name":"minutesPerWeek","parameterTypes":[] }, {"name":"name","parameterTypes":[] }, {"name":"projectTitle","parameterTypes":[] }, {"name":"scheduleFrom","parameterTypes":[] }, {"name":"startDate","parameterTypes":[] }, {"name":"statusDate","parameterTypes":[] }]
+},
+{
+  "name":"com.huangbuild.mpp.model.RelationData",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"driving","parameterTypes":[] }, {"name":"lag","parameterTypes":[] }, {"name":"predecessorTaskId","parameterTypes":[] }, {"name":"predecessorTaskName","parameterTypes":[] }, {"name":"predecessorTaskUniqueId","parameterTypes":[] }, {"name":"successorTaskId","parameterTypes":[] }, {"name":"successorTaskName","parameterTypes":[] }, {"name":"successorTaskUniqueId","parameterTypes":[] }, {"name":"type","parameterTypes":[] }, {"name":"typeName","parameterTypes":[] }, {"name":"uniqueId","parameterTypes":[] }]
+},
+{
+  "name":"com.huangbuild.mpp.model.ResourceData",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"actualWork","parameterTypes":[] }, {"name":"baselineWork","parameterTypes":[] }, {"name":"calendarName","parameterTypes":[] }, {"name":"code","parameterTypes":[] }, {"name":"group","parameterTypes":[] }, {"name":"id","parameterTypes":[] }, {"name":"materialLabel","parameterTypes":[] }, {"name":"maxUnits","parameterTypes":[] }, {"name":"name","parameterTypes":[] }, {"name":"remainingWork","parameterTypes":[] }, {"name":"type","parameterTypes":[] }, {"name":"uniqueId","parameterTypes":[] }, {"name":"work","parameterTypes":[] }]
+},
+{
+  "name":"com.huangbuild.mpp.model.TaskData",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"active","parameterTypes":[] }, {"name":"actualFinish","parameterTypes":[] }, {"name":"actualStart","parameterTypes":[] }, {"name":"actualWork","parameterTypes":[] }, {"name":"baselineDuration","parameterTypes":[] }, {"name":"baselineFinish","parameterTypes":[] }, {"name":"baselineStart","parameterTypes":[] }, {"name":"baselineWork","parameterTypes":[] }, {"name":"calendarName","parameterTypes":[] }, {"name":"childTaskIds","parameterTypes":[] }, {"name":"childTaskUniqueIds","parameterTypes":[] }, {"name":"critical","parameterTypes":[] }, {"name":"duration","parameterTypes":[] }, {"name":"finish","parameterTypes":[] }, {"name":"id","parameterTypes":[] }, {"name":"milestone","parameterTypes":[] }, {"name":"name","parameterTypes":[] }, {"name":"notes","parameterTypes":[] }, {"name":"outlineLevel","parameterTypes":[] }, {"name":"outlineNumber","parameterTypes":[] }, {"name":"parentTaskId","parameterTypes":[] }, {"name":"parentTaskUniqueId","parameterTypes":[] }, {"name":"percentComplete","parameterTypes":[] }, {"name":"physicalPercentComplete","parameterTypes":[] }, {"name":"remainingWork","parameterTypes":[] }, {"name":"start","parameterTypes":[] }, {"name":"summary","parameterTypes":[] }, {"name":"uniqueId","parameterTypes":[] }, {"name":"wbs","parameterTypes":[] }, {"name":"work","parameterTypes":[] }]
+},
+{
+  "name":"com.huangbuild.mpp.model.TimephasedAssignmentData",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"assignmentUniqueId","parameterTypes":[] }, {"name":"dailyDistribution","parameterTypes":[] }, {"name":"materialLabel","parameterTypes":[] }, {"name":"rawSegments","parameterTypes":[] }, {"name":"resourceGroup","parameterTypes":[] }, {"name":"resourceId","parameterTypes":[] }, {"name":"resourceName","parameterTypes":[] }, {"name":"resourceType","parameterTypes":[] }, {"name":"resourceUniqueId","parameterTypes":[] }, {"name":"taskId","parameterTypes":[] }, {"name":"taskName","parameterTypes":[] }, {"name":"taskUniqueId","parameterTypes":[] }]
+},
+{
+  "name":"com.huangbuild.mpp.model.TimephasedDailyData",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"actualCost","parameterTypes":[] }, {"name":"actualMaterialUnits","parameterTypes":[] }, {"name":"actualWorkHours","parameterTypes":[] }, {"name":"baselineCost","parameterTypes":[] }, {"name":"baselineWorkHours","parameterTypes":[] }, {"name":"cost","parameterTypes":[] }, {"name":"date","parameterTypes":[] }, {"name":"materialUnits","parameterTypes":[] }, {"name":"plannedWorkHours","parameterTypes":[] }, {"name":"remainingMaterialUnits","parameterTypes":[] }, {"name":"remainingWorkHours","parameterTypes":[] }, {"name":"workHours","parameterTypes":[] }]
+},
+{
+  "name":"com.huangbuild.mpp.model.TimephasedSegmentData",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"amountPerHour","parameterTypes":[] }, {"name":"category","parameterTypes":[] }, {"name":"costPerHour","parameterTypes":[] }, {"name":"finish","parameterTypes":[] }, {"name":"start","parameterTypes":[] }, {"name":"totalCost","parameterTypes":[] }, {"name":"totalWork","parameterTypes":[] }]
+},
+{
+  "name":"java.io.Serializable",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"java.lang.Class",
+  "methods":[{"name":"getRecordComponents","parameterTypes":[] }, {"name":"isRecord","parameterTypes":[] }]
+},
+{
+  "name":"java.lang.Comparable",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"java.lang.Double",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true
+},
+{
+  "name":"java.lang.Iterable",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"java.lang.Number",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"java.lang.Record",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"java.lang.constant.Constable",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"java.lang.constant.ConstantDesc",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"java.lang.reflect.RecordComponent",
+  "methods":[{"name":"getName","parameterTypes":[] }, {"name":"getType","parameterTypes":[] }]
+},
+{
+  "name":"java.util.AbstractCollection",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"java.util.Collection",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"java.util.ImmutableCollections$AbstractImmutableCollection",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"java.util.ImmutableCollections$AbstractImmutableList",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"java.util.ImmutableCollections$ListN",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllDeclaredConstructors":true
+},
+{
+  "name":"java.util.List",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"java.util.RandomAccess",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"java.util.concurrent.atomic.AtomicReference",
+  "fields":[{"name":"value"}]
+},
+{
+  "name":"org.apache.logging.log4j.jul.LogManager"
+},
+{
+  "name":"org.mpxj.mpp.MPP14Reader",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"org.osgi.framework.FrameworkUtil"
+}
+]

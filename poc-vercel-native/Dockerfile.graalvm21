@@ -1,0 +1,27 @@
+# Amazon Linux 2023 + GraalVM CE 21.0.2 (x86_64) builder matching Vercel Functions Linux runtime (glibc 2.34)
+FROM amazonlinux:2023
+
+RUN dnf update -y && \
+    dnf install -y \
+        tar \
+        gzip \
+        unzip \
+        which \
+        gcc \
+        gcc-c++ \
+        glibc-devel \
+        zlib-devel \
+        findutils \
+        time && \
+    dnf clean all
+
+ARG GRAAL_VERSION=21.0.2
+RUN curl -fsSL "https://github.com/graalvm/graalvm-ce-builds/releases/download/jdk-${GRAAL_VERSION}/graalvm-community-jdk-${GRAAL_VERSION}_linux-x64_bin.tar.gz" \
+    | tar -xz -C /opt && \
+    mv /opt/graalvm-community-openjdk-* /opt/graalvm
+
+ENV JAVA_HOME=/opt/graalvm
+ENV PATH="/opt/graalvm/bin:${PATH}"
+
+WORKDIR /work
+CMD ["bash"]

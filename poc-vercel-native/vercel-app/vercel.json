@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/v1/mpp/parse.js": {
+      "includeFiles": "bin/huang-mpp-parser",
+      "memory": 1024,
+      "maxDuration": 60
+    },
+    "api/v1/mpp/health.js": {
+      "includeFiles": "bin/huang-mpp-parser",
+      "memory": 256,
+      "maxDuration": 10
+    }
+  }
+}

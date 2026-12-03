@@ -1,0 +1,28 @@
+# Maven build outputs
+target/
+
+# Parser runtime outputs & customer test data (NEVER commit customer schedules)
+output/
+output-test/
+*.mpp
+poc-vercel-native/native-out-*.json
+
+# Compiled Linux native binaries & shared libraries (build reproducibly via Dockerfile.graalvm21 + build-native.sh)
+poc-vercel-native/bin/
+poc-vercel-native/vercel-app/bin/
+
+# Node.js / Vercel local files
+node_modules/
+.vercel/
+.env
+.env.*
+
+# Local clone folder if present
+huangmpp/
+
+# IDE & OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
