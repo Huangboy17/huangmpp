@@ -1,0 +1,6 @@
+# Explicitly override parent .gitignore so bin/huang-mpp-parser IS uploaded to Vercel
+node_modules
+.vercel
+*.mpp
+*.log
+test-poc.mjs
